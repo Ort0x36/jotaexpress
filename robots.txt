@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://jotaexpress.vercel.app/sitemap.xml
